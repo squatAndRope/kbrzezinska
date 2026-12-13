@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klaudia Brzezińska · squat and rope</title>
+  <meta name="description" content="Data engineer, aerial rope artist and founder of Fundacja Cyrkarium. Documentary about aerial arts during the war in Ukraine.">
+  <link rel="canonical" href="https://kbrzezinska.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kbrzezinska.com/">
+  <meta property="og:title" content="Klaudia Brzezińska · squat and rope">
+  <meta property="og:description" content="Data engineer. Aerial rope lover. Founder of Cyrkarium.">
+  <meta property="og:image" content="https://kbrzezinska.com/assets/images/og-card.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f1311">
+  <link rel="icon" href="assets/images/portrait.jpg">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero__text">
+      <p class="eyebrow">squat and rope</p>
+      <h1>Klaudia<br>Brzezińska</h1>
+      <p class="lead">Data engineer. Aerial rope lover. Founder of&nbsp;Cyrkarium.</p>
+      <p class="muted">Lived in Germany, Austria, Ukraine and&nbsp;Hungary.</p>
+      <nav class="links" aria-label="Contact and social">
+        <a href="https://www.instagram.com/squat_and_rope/">Instagram</a>
+        <a href="https://www.linkedin.com/in/klaudia-brzezinska/">LinkedIn</a>
+        <a href="https://youtu.be/qaxiRb_Bo-o">YouTube</a>
+        <a href="mailto:mail@kbrzezinska.com">Email</a>
+      </nav>
+    </div>
+    <figure class="hero__photo">
+      <img src="assets/images/portrait.jpg" width="420" height="420" alt="Klaudia on an aerial rope under a steel bridge">
+    </figure>
+  </header>
+
+  <main>
+
+    <section class="section" id="film">
+      <div class="section__head">
+        <p class="eyebrow">Watch</p>
+        <h2>Documentary, 51′</h2>
+        <p class="muted">A film about aerial arts during the war in&nbsp;Ukraine.</p>
+      </div>
+      <button class="video video--wide" data-yt="qaxiRb_Bo-o" aria-label="Play the documentary">
+        <img src="assets/images/documentary.jpg" width="1280" height="720" alt="" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <section class="section section--split" id="rope">
+      <div class="section__head">
+        <p class="eyebrow">On the rope</p>
+        <h2>Aerial rope lover</h2>
+        <p class="muted">A short piece from a performance.</p>
+        <a class="arrow" href="https://www.instagram.com/squat_and_rope/">More on Instagram</a>
+      </div>
+      <button class="video video--tall" data-yt="tidkl4EcLhg" aria-label="Play the rope video">
+        <img src="assets/images/rope-short.webp" width="1280" height="720" alt="" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <section class="section" id="media">
+      <div class="section__head">
+        <p class="eyebrow">Media</p>
+        <h2>Me about Ukraine</h2>
+      </div>
+      <ul class="list">
+        <li><a href="https://www.polskieradio.pl/podcasty/po-prostu-wschod/zycie-w-bombardowanym-codziennie-miescie-kijow-oczami-klaudii-brzezinskiej"><span>Po prostu Wschód</span><small>Polskie Radio podcast</small></a></li>
+        <li><a href="https://www.youtube.com/watch?v=R7F1KlpUQ84"><span>Talk with Marcin Strzyżewski</span><small>YouTube</small></a></li>
+        <li><a href="https://www.instagram.com/stacja_frustracja/"><span>Stacja Frustracja</span><small>Instagram</small></a></li>
+      </ul>
+    </section>
+
+    <section class="section cyrkarium" id="cyrkarium">
+      <a class="cyrkarium__logo" href="https://cyrkarium.com" aria-label="Fundacja Cyrkarium">
+        <img src="assets/images/cyrkarium-logo.png" width="299" height="352" alt="Cyrkarium logo" loading="lazy">
+      </a>
+      <div>
+        <p class="eyebrow">Cyrkarium</p>
+        <h2>Non-profit supporting aerial arts in&nbsp;Poland</h2>
+        <p class="muted">Founded in 2025. Workshops, events and LIFTED, the Polish Aerial Arts Festival in&nbsp;Łódź.</p>
+        <a class="arrow" href="https://cyrkarium.com">cyrkarium.com</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© Klaudia Brzezińska</span>
+    <a href="mailto:mail@kbrzezinska.com">mail@kbrzezinska.com</a>
+  </footer>
+
+  <script>
+    // Load YouTube only after a click (no cookies before that).
+    document.querySelectorAll('.video[data-yt]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.yt + '?autoplay=1&rel=0';
+        f.title = btn.getAttribute('aria-label');
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        var box = document.createElement('div');
+        box.className = btn.className;
+        box.appendChild(f);
+        btn.replaceWith(box);
+      });
+    });
+  </script>
+</body>
+</html>
