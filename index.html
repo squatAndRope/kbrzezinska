@@ -12,90 +12,111 @@
   <meta property="og:description" content="Data engineer. Aerial rope lover. Founder of Cyrkarium.">
   <meta property="og:image" content="https://kbrzezinska.com/assets/images/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0f1311">
+  <meta name="theme-color" content="#f3ede3">
   <link rel="icon" href="assets/images/portrait.jpg">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
-  <header class="hero">
-    <div class="hero__text">
-      <p class="eyebrow">squat and rope</p>
-      <h1>Klaudia<br>Brzezińska</h1>
-      <p class="lead">Data engineer. Aerial rope lover. Founder of&nbsp;Cyrkarium.</p>
-      <p class="muted">Lived in Germany, Austria, Ukraine and&nbsp;Hungary.</p>
-      <nav class="links" aria-label="Contact and social">
-        <a href="https://www.instagram.com/squat_and_rope/">Instagram</a>
-        <a href="https://www.linkedin.com/in/klaudia-brzezinska/">LinkedIn</a>
-        <a href="https://youtu.be/qaxiRb_Bo-o">YouTube</a>
-        <a href="mailto:mail@kbrzezinska.com">Email</a>
-      </nav>
-    </div>
-    <figure class="hero__photo">
-      <img src="assets/images/portrait.jpg" width="420" height="420" alt="Klaudia on an aerial rope under a steel bridge">
-    </figure>
+  <header class="masthead">
+    <a class="masthead__name" href="#top">K. Brzezińska</a>
+    <nav aria-label="Sections">
+      <a href="#film">Film</a>
+      <a href="#media">Media</a>
+      <a href="#cyrkarium">Cyrkarium</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main>
+  <main id="top">
 
-    <section class="section" id="film">
-      <div class="section__head">
-        <p class="eyebrow">Watch</p>
-        <h2>Documentary, 51′</h2>
-        <p class="muted">A film about aerial arts during the war in&nbsp;Ukraine.</p>
+    <!-- Okładka -->
+    <section class="cover">
+      <p class="kicker"><span>squat</span> <em>&amp;</em> <span>rope</span></p>
+      <h1 class="cover__title">Klaudia<br><em>Brzezińska</em></h1>
+      <figure class="cover__photo">
+        <img src="assets/images/portrait.jpg" width="420" height="420" alt="Klaudia on an aerial rope under a steel bridge">
+      </figure>
+      <div class="cover__intro">
+        <p class="dropcap">Data engineer. Aerial rope lover. Founder of&nbsp;Cyrkarium. Lived in Germany, Austria, Ukraine and&nbsp;Hungary.</p>
+        <ul class="tags" aria-label="Elsewhere">
+          <li><a href="https://www.instagram.com/squat_and_rope/">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/klaudia-brzezinska/">LinkedIn</a></li>
+          <li><a href="https://youtu.be/qaxiRb_Bo-o">YouTube</a></li>
+          <li><a href="mailto:mail@kbrzezinska.com">Email</a></li>
+        </ul>
       </div>
-      <button class="video video--wide" data-yt="qaxiRb_Bo-o" aria-label="Play the documentary">
+    </section>
+
+    <!-- Film -->
+    <section class="feature" id="film">
+      <header class="feature__head">
+        <p class="label"><span class="num">01</span> The documentary</p>
+        <h2>Wojna w&nbsp;Ukrainie <em>oczami tych, którzy wciąż latają</em></h2>
+        <dl class="facts">
+          <div><dt>Length</dt><dd>51′</dd></div>
+          <div><dt>Subject</dt><dd>Aerial arts during the war in&nbsp;Ukraine</dd></div>
+        </dl>
+      </header>
+      <button class="video" data-yt="qaxiRb_Bo-o" aria-label="Play the documentary">
         <img src="assets/images/documentary.jpg" width="1280" height="720" alt="" loading="lazy">
-        <span class="play" aria-hidden="true"></span>
+        <span class="play"><span>Play film</span></span>
       </button>
     </section>
 
-    <section class="section section--split" id="rope">
-      <div class="section__head">
-        <p class="eyebrow">On the rope</p>
-        <h2>Aerial rope lover</h2>
-        <p class="muted">A short piece from a performance.</p>
-        <a class="arrow" href="https://www.instagram.com/squat_and_rope/">More on Instagram</a>
-      </div>
+    <!-- Lina -->
+    <section class="rope">
       <button class="video video--tall" data-yt="tidkl4EcLhg" aria-label="Play the rope video">
         <img src="assets/images/rope-short.webp" width="1280" height="720" alt="" loading="lazy">
-        <span class="play" aria-hidden="true"></span>
+        <span class="play"><span>Play</span></span>
       </button>
-    </section>
-
-    <section class="section" id="media">
-      <div class="section__head">
-        <p class="eyebrow">Media</p>
-        <h2>Me about Ukraine</h2>
+      <div class="rope__text">
+        <p class="label"><span class="num">02</span> On the rope</p>
+        <h2>Aerial rope <em>lover</em></h2>
+        <p class="body">A short piece from a performance. More on&nbsp;Instagram.</p>
+        <a class="more" href="https://www.instagram.com/squat_and_rope/">@squat_and_rope</a>
       </div>
-      <ul class="list">
-        <li><a href="https://www.polskieradio.pl/podcasty/po-prostu-wschod/zycie-w-bombardowanym-codziennie-miescie-kijow-oczami-klaudii-brzezinskiej"><span>Po prostu Wschód</span><small>Polskie Radio podcast</small></a></li>
-        <li><a href="https://www.youtube.com/watch?v=R7F1KlpUQ84"><span>Talk with Marcin Strzyżewski</span><small>YouTube</small></a></li>
-        <li><a href="https://www.instagram.com/stacja_frustracja/"><span>Stacja Frustracja</span><small>Instagram</small></a></li>
-      </ul>
     </section>
 
-    <section class="section cyrkarium" id="cyrkarium">
-      <a class="cyrkarium__logo" href="https://cyrkarium.com" aria-label="Fundacja Cyrkarium">
-        <img src="assets/images/cyrkarium-logo.png" width="299" height="352" alt="Cyrkarium logo" loading="lazy">
-      </a>
+    <!-- Media -->
+    <section class="media" id="media">
+      <p class="label"><span class="num">03</span> Media</p>
+      <h2>Me about <em>Ukraine</em></h2>
+      <ol class="index">
+        <li><a href="https://www.polskieradio.pl/podcasty/po-prostu-wschod/zycie-w-bombardowanym-codziennie-miescie-kijow-oczami-klaudii-brzezinskiej">
+          <span class="index__title">Po prostu Wschód</span><span class="index__src">Polskie Radio · podcast</span></a></li>
+        <li><a href="https://www.youtube.com/watch?v=R7F1KlpUQ84">
+          <span class="index__title">Talk with Marcin Strzyżewski</span><span class="index__src">YouTube · interview</span></a></li>
+        <li><a href="https://www.instagram.com/stacja_frustracja/">
+          <span class="index__title">Stacja Frustracja</span><span class="index__src">Instagram</span></a></li>
+      </ol>
+    </section>
+
+    <!-- Cyrkarium -->
+    <section class="cyrkarium" id="cyrkarium">
+      <img class="cyrkarium__logo" src="assets/images/cyrkarium-logo.png" width="299" height="352" alt="Cyrkarium logo" loading="lazy">
       <div>
-        <p class="eyebrow">Cyrkarium</p>
-        <h2>Non-profit supporting aerial arts in&nbsp;Poland</h2>
-        <p class="muted">Founded in 2025. Workshops, events and LIFTED, the Polish Aerial Arts Festival in&nbsp;Łódź.</p>
-        <a class="arrow" href="https://cyrkarium.com">cyrkarium.com</a>
+        <p class="label label--light"><span class="num">04</span> Fundacja Cyrkarium</p>
+        <h2>A non-profit for aerial arts <em>in&nbsp;Poland</em></h2>
+        <p class="body">Founded in 2025. Workshops, events and LIFTED, the Polish Aerial Arts Festival in&nbsp;Łódź.</p>
+        <a class="more more--light" href="https://cyrkarium.com">cyrkarium.com</a>
       </div>
     </section>
 
   </main>
 
-  <footer class="footer">
-    <span>© Klaudia Brzezińska</span>
-    <a href="mailto:mail@kbrzezinska.com">mail@kbrzezinska.com</a>
+  <footer class="footer" id="contact">
+    <p class="label"><span class="num">05</span> Contact</p>
+    <a class="footer__mail" href="mailto:mail@kbrzezinska.com">Say <em>hello</em></a>
+    <div class="footer__row">
+      <span>mail@kbrzezinska.com</span>
+      <span>© Klaudia Brzezińska</span>
+    </div>
   </footer>
 
   <script>
-    // Load YouTube only after a click (no cookies before that).
+    // YouTube ładuje się dopiero po kliknięciu (bez cookies wcześniej).
     document.querySelectorAll('.video[data-yt]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var f = document.createElement('iframe');
