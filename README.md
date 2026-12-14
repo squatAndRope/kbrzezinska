@@ -11,6 +11,8 @@ Osobista strona Klaudii Brzezińskiej. Czysty HTML i CSS, bez frameworka i bez C
 
 **Filmy** z YouTube ładują się dopiero po kliknięciu (youtube-nocookie), więc strona nie ustawia ciasteczek.
 
+**Statystyki odwiedzin:** GoatCounter, bez cookies. Panel: https://kbrzezinska.goatcounter.com
+
 **Po zmianie `styles.css`** podbij numer `?v=` w `index.html`.
 
 **Podgląd lokalnie:** otwórz `index.html` w przeglądarce.
