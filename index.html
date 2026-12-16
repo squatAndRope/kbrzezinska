@@ -4,212 +4,185 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Klaudia Brzezińska · squat and rope</title>
-  <meta name="description" content="Data engineer, bioinformatician and aerial rope instructor. Founder of Fundacja Cyrkarium, lecturer, and storyteller about Ukraine.">
+  <meta name="description" content="Data engineer, bioinformatician and aerial rope instructor. Founder of Fundacja Cyrkarium, lecturer and TEDx speaker about life in wartime Kyiv.">
   <link rel="canonical" href="https://kbrzezinska.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kbrzezinska.com/">
   <meta property="og:title" content="Klaudia Brzezińska · squat and rope">
-  <meta property="og:description" content="Data engineer. Aerial rope lover. Founder of Cyrkarium.">
+  <meta property="og:description" content="Data engineer · Bioinformatician · Aerial rope instructor">
   <meta property="og:image" content="https://kbrzezinska.com/assets/images/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#f3ede3">
   <link rel="icon" href="assets/images/portrait.jpg">
   <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
-  <header class="masthead">
-    <a class="masthead__name" href="#top">K. Brzezińska</a>
+  <header class="bar">
+    <a class="bar__name" href="#top">K. Brzezińska</a>
     <nav aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#ukraine">Ukraine</a>
-      <a href="#cyrkarium">Cyrkarium</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#watch">Watch</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="top">
 
-    <!-- Okładka -->
-    <section class="cover">
-      <p class="kicker"><span>squat</span> <em>&amp;</em> <span>rope</span></p>
-      <h1 class="cover__title">Klaudia<br><em>Brzezińska</em></h1>
-      <figure class="cover__photo">
+    <!-- Wizytówka -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="kicker">squat <em>&amp;</em> rope</p>
+        <h1>Klaudia <em>Brzezińska</em></h1>
+        <p class="roles">Data engineer <span>·</span> Bioinformatician <span>·</span> Aerial rope instructor</p>
+        <p class="bio">Physicist by training, data engineer by trade, aerialist at heart. Founder of Fundacja&nbsp;Cyrkarium. I teach programming to scientists and speak about life in wartime&nbsp;Kyiv.</p>
+
+        <dl class="stats">
+          <div><dt>4</dt><dd>countries<small>Germany · Austria · Ukraine · Hungary</small></dd></div>
+          <div><dt>4</dt><dd>languages<small>Polski · Deutsch · English · <span lang="uk">Українська</span></small></dd></div>
+          <div><dt>7<sup>+</sup></dt><dd>years<small>in software &amp; data</small></dd></div>
+        </dl>
+
+        <div class="actions">
+          <a class="btn btn--solid" href="mailto:mail@kbrzezinska.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/klaudia-brzezinska/">LinkedIn</a>
+          <a class="btn" href="https://www.instagram.com/squat_and_rope/">Instagram</a>
+          <a class="btn" href="https://youtu.be/qaxiRb_Bo-o">YouTube</a>
+        </div>
+      </div>
+      <figure class="hero__photo">
         <img src="assets/images/portrait.jpg" width="420" height="420" alt="Klaudia on an aerial rope under a steel bridge">
       </figure>
-      <div class="cover__intro">
-        <p class="dropcap">Data engineer, physicist and bioinformatician. Aerial rope instructor and founder of Fundacja&nbsp;Cyrkarium. I teach programming and tell stories about&nbsp;Ukraine.</p>
-        <ul class="tags" aria-label="Elsewhere">
-          <li><a href="https://www.instagram.com/squat_and_rope/">Instagram</a></li>
-          <li><a href="https://www.linkedin.com/in/klaudia-brzezinska/">LinkedIn</a></li>
-          <li><a href="https://youtu.be/qaxiRb_Bo-o">YouTube</a></li>
-          <li><a href="mailto:mail@kbrzezinska.com">Email</a></li>
-        </ul>
-      </div>
     </section>
 
-    <!-- W liczbach -->
-    <section class="numbers" id="about" aria-label="In numbers">
-      <div class="numbers__item">
-        <p class="numbers__big">4</p>
-        <p class="numbers__what">countries lived in</p>
-        <p class="numbers__list">Germany · Austria · Ukraine · Hungary</p>
+    <!-- Oś czasu -->
+    <section class="timeline" id="timeline">
+      <div class="timeline__head">
+        <h2>Time<em>line</em></h2>
+        <div class="filters" role="group" aria-label="Filter the timeline">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="work" aria-pressed="false"><i class="dot dot--work"></i>Work</button>
+          <button type="button" data-filter="edu" aria-pressed="false"><i class="dot dot--edu"></i>Education</button>
+          <button type="button" data-filter="teach" aria-pressed="false"><i class="dot dot--teach"></i>Teaching</button>
+          <button type="button" data-filter="ukraine" aria-pressed="false"><i class="dot dot--ukraine"></i>Ukraine</button>
+          <button type="button" data-filter="aerial" aria-pressed="false"><i class="dot dot--aerial"></i>Aerial</button>
+        </div>
       </div>
-      <div class="numbers__item">
-        <p class="numbers__big">4</p>
-        <p class="numbers__what">languages</p>
-        <p class="numbers__list" lang="mul">Polski · Deutsch · English · <span lang="uk">Українська</span></p>
-      </div>
-      <div class="numbers__item">
-        <p class="numbers__big">7<sup>+</sup></p>
-        <p class="numbers__what">years in software &amp; data</p>
-        <p class="numbers__list">Python · SQL · Snowflake</p>
-      </div>
-      <div class="numbers__item">
-        <p class="numbers__big">1</p>
-        <p class="numbers__what">foundation</p>
-        <p class="numbers__list">Fundacja Cyrkarium</p>
-      </div>
-    </section>
 
-    <!-- Życiorys -->
-    <section class="cv">
-      <div class="cv__head">
-        <p class="label"><span class="num">01</span> Life so far</p>
-        <h2>From physics <em>to&nbsp;data and&nbsp;rope</em></h2>
-        <a class="more" href="https://www.linkedin.com/in/klaudia-brzezinska/">Full CV on LinkedIn</a>
-      </div>
-      <ol class="timeline">
-        <li>
-          <span class="timeline__when">2012–2017</span>
-          <div><h3>Technical Physics, BSc &amp; MSc</h3><p>Gdańsk University of Technology · Gdańsk, Poland</p></div>
+      <ol class="tl">
+        <li class="tl__year">
+          <h3 class="tl__y">2026</h3>
+          <ul class="tl__items">
+            <li class="ev" data-cat="aerial"><span class="ev__tag">Aerial</span>
+              <h4>LIFTED, Polish Aerial Arts Festival</h4>
+              <p>Łódź · organised by Fundacja Cyrkarium</p></li>
+            <li class="ev" data-cat="ukraine"><span class="ev__tag">Ukraine</span>
+              <h4>TEDxGdansk talk</h4>
+              <p>“Nocą ostrzał, rano praca. Czego nauczył mnie Kijów o&nbsp;wojnie i&nbsp;życiu”</p>
+              <a href="https://www.youtube.com/watch?v=gSSPzODWpBA">Watch the talk</a></li>
+            <li class="ev" data-cat="ukraine"><span class="ev__tag">Ukraine</span>
+              <h4>Documentary, 51′</h4>
+              <p>“Wojna w Ukrainie oczami tych, którzy wciąż latają”, about aerial arts during the war</p>
+              <a href="#watch">Watch the film</a></li>
+            <li class="ev" data-cat="edu"><span class="ev__tag">Education</span>
+              <h4>MSc Bioinformatics</h4>
+              <p>FH Campus Wien, 2021–2026 · thesis on the urban environmental and human palm microbiome</p></li>
+          </ul>
         </li>
-        <li>
-          <span class="timeline__when">2017–2021</span>
-          <div><h3>Software engineer</h3><p>Android, front-end and full-stack work in Leipzig, Germany, then Vienna, Austria</p></div>
+
+        <li class="tl__year">
+          <h3 class="tl__y">2025</h3>
+          <ul class="tl__items">
+            <li class="ev" data-cat="aerial"><span class="ev__tag">Aerial</span>
+              <h4>Founded Fundacja Cyrkarium</h4>
+              <p>Founder &amp; president of a non-profit for aerial arts in Poland</p>
+              <a href="https://cyrkarium.com">cyrkarium.com</a></li>
+            <li class="ev" data-cat="teach"><span class="ev__tag">Teaching</span>
+              <h4>Visiting lecturer, Kyiv School of Economics</h4>
+              <p>Programming and computing basics for bioinformatics</p></li>
+            <li class="ev" data-cat="ukraine"><span class="ev__tag">Ukraine</span>
+              <h4>Interviews about Kyiv</h4>
+              <p>Talk with Marcin Strzyżewski · Polskie Radio “Po prostu Wschód”</p>
+              <a href="https://www.youtube.com/watch?v=R7F1KlpUQ84">Talk</a> <a href="https://www.polskieradio.pl/podcasty/po-prostu-wschod/zycie-w-bombardowanym-codziennie-miescie-kijow-oczami-klaudii-brzezinskiej">Podcast</a></li>
+          </ul>
         </li>
-        <li>
-          <span class="timeline__when">2021–2024</span>
-          <div><h3>Software engineer, data science</h3><p>DataScience Services GmbH · Vienna, Austria</p></div>
+
+        <li class="tl__year">
+          <h3 class="tl__y">2024</h3>
+          <ul class="tl__items">
+            <li class="ev" data-cat="work"><span class="ev__tag">Work</span>
+              <h4>Data engineer, DM Tech Polska</h4>
+              <p>Since Nov 2024 · ETL pipelines in Python, SQL and Snowflake</p></li>
+            <li class="ev" data-cat="teach"><span class="ev__tag">Teaching</span>
+              <h4>Instructor, CRABS Computational Research</h4>
+              <p>Since 2024 · Python course for biologists, own datasets and materials</p></li>
+            <li class="ev" data-cat="work"><span class="ev__tag">Work</span>
+              <h4>Data engineer, NIX</h4>
+              <p>Budapest, Hungary · Python, SQL, AWS</p></li>
+          </ul>
         </li>
-        <li>
-          <span class="timeline__when">2021–2026</span>
-          <div><h3>Bioinformatics, MSc</h3><p>FH Campus Wien · thesis on the urban environmental microbiome and the human palm microbiome</p></div>
-        </li>
-        <li>
-          <span class="timeline__when">2024</span>
-          <div><h3>Data engineer</h3><p>NIX · Budapest, Hungary</p></div>
-        </li>
-        <li>
-          <span class="timeline__when">2024–now</span>
-          <div><h3>Data engineer</h3><p>DM Tech Polska · ETL pipelines in Python, SQL and Snowflake</p></div>
-        </li>
-        <li>
-          <span class="timeline__when">2025</span>
-          <div><h3>Founded Fundacja Cyrkarium</h3><p>A non-profit for aerial arts in Poland</p></div>
+
+        <li class="tl__year">
+          <h3 class="tl__y tl__y--small">Earlier</h3>
+          <ul class="tl__items">
+            <li class="ev" data-cat="work"><span class="ev__tag">Work</span>
+              <h4>Software engineer, DataScience Services</h4>
+              <p>Vienna, Austria · 2021–2024 · Python, R, React, Kubernetes</p></li>
+            <li class="ev" data-cat="work"><span class="ev__tag">Work</span>
+              <h4>Software engineer in Leipzig &amp; Vienna</h4>
+              <p>2017–2021 · Android, front-end and full-stack roles</p></li>
+            <li class="ev" data-cat="edu"><span class="ev__tag">Education</span>
+              <h4>BSc &amp; MSc Technical Physics</h4>
+              <p>Gdańsk University of Technology, 2012–2017</p></li>
+          </ul>
         </li>
       </ol>
     </section>
 
-    <!-- Nauczanie -->
-    <section class="teaching" id="teaching">
-      <div class="teaching__head">
-        <p class="label"><span class="num">02</span> Teaching</p>
-        <h2>I teach code <em>to&nbsp;scientists</em></h2>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <p class="card__when">2025</p>
-          <h3>Kyiv School of Economics</h3>
-          <p class="card__role">Visiting lecturer</p>
-          <p>Programming and computing basics for bioinformatics.</p>
-        </article>
-        <article class="card">
-          <p class="card__when">2024–now</p>
-          <h3>CRABS Computational Research</h3>
-          <p class="card__role">Instructor</p>
-          <p>A Python course for biologists in six blocks, with my own datasets and materials.</p>
-        </article>
-        <article class="card">
-          <p class="card__when">On the rope</p>
-          <h3>Aerial rope</h3>
-          <p class="card__role">Instructor</p>
-          <p>Teaching aerial rope.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Ukraina -->
-    <section class="feature" id="ukraine">
-      <header class="feature__head">
-        <p class="label"><span class="num">03</span> Telling Ukraine's story</p>
-        <h2>Wojna w&nbsp;Ukrainie <em>oczami tych, którzy wciąż latają</em></h2>
-        <dl class="facts">
-          <div><dt>Documentary</dt><dd>51′</dd></div>
-          <div><dt>Subject</dt><dd>Aerial arts during the war in&nbsp;Ukraine</dd></div>
-        </dl>
-      </header>
-      <button class="video" data-yt="qaxiRb_Bo-o" aria-label="Play the documentary">
-        <img src="assets/images/documentary.jpg" width="1280" height="720" alt="" loading="lazy">
-        <span class="play"><span>Play film</span></span>
-      </button>
-
-      <div class="talks">
-        <h3 class="talks__title">Interviews &amp; talks</h3>
-        <ol class="index">
-          <li><a href="https://www.youtube.com/watch?v=gSSPzODWpBA">
-            <span class="index__title">Nocą ostrzał, rano praca. <em>Czego nauczył mnie Kijów o&nbsp;wojnie i&nbsp;życiu</em></span><span class="index__src">TEDxGdansk · talk</span></a></li>
-          <li><a href="https://www.polskieradio.pl/podcasty/po-prostu-wschod/zycie-w-bombardowanym-codziennie-miescie-kijow-oczami-klaudii-brzezinskiej">
-            <span class="index__title">Po prostu Wschód</span><span class="index__src">Polskie Radio · podcast</span></a></li>
-          <li><a href="https://www.youtube.com/watch?v=R7F1KlpUQ84">
-            <span class="index__title">Talk with Marcin Strzyżewski</span><span class="index__src">YouTube · interview</span></a></li>
-          <li><a href="https://www.instagram.com/stacja_frustracja/">
-            <span class="index__title">Stacja Frustracja</span><span class="index__src">Instagram</span></a></li>
-        </ol>
-        <p class="invite">Want me to talk about Ukraine, aerial arts or data at your event? <a href="mailto:mail@kbrzezinska.com?subject=Talk%20invitation">Invite me</a></p>
-      </div>
-    </section>
-
-    <!-- Lina -->
-    <section class="rope">
-      <button class="video video--tall" data-yt="tidkl4EcLhg" aria-label="Play the rope video">
-        <img src="assets/images/rope-short.webp" width="1280" height="720" alt="" loading="lazy">
-        <span class="play"><span>Play</span></span>
-      </button>
-      <div class="rope__text">
-        <p class="label"><span class="num">04</span> On the rope</p>
-        <h2>Aerial rope <em>lover</em></h2>
-        <p class="body">A short piece from a performance. More on&nbsp;Instagram.</p>
-        <a class="more" href="https://www.instagram.com/squat_and_rope/">@squat_and_rope</a>
-      </div>
-    </section>
-
-    <!-- Cyrkarium -->
-    <section class="cyrkarium" id="cyrkarium">
-      <img class="cyrkarium__logo" src="assets/images/cyrkarium-logo.png" width="299" height="352" alt="Cyrkarium logo" loading="lazy">
-      <div>
-        <p class="label label--light"><span class="num">05</span> Fundacja Cyrkarium</p>
-        <h2>A non-profit for aerial arts <em>in&nbsp;Poland</em></h2>
-        <p class="body">I founded it in 2025 and I am its president. Workshops, events and LIFTED, the Polish Aerial Arts Festival in&nbsp;Łódź.</p>
-        <a class="more more--light" href="https://cyrkarium.com">cyrkarium.com</a>
+    <!-- Filmy -->
+    <section class="watch" id="watch">
+      <h2>Watch</h2>
+      <div class="watch__grid">
+        <figure>
+          <button class="video" data-yt="gSSPzODWpBA" aria-label="Play the TEDxGdansk talk">
+            <img src="assets/images/tedx.jpg" width="1280" height="720" alt="" loading="lazy">
+            <span class="play">Play</span>
+          </button>
+          <figcaption><strong>TEDxGdansk</strong> What Kyiv taught me about war and life · in Polish</figcaption>
+        </figure>
+        <figure>
+          <button class="video" data-yt="qaxiRb_Bo-o" aria-label="Play the documentary">
+            <img src="assets/images/documentary.jpg" width="1280" height="720" alt="" loading="lazy">
+            <span class="play">Play</span>
+          </button>
+          <figcaption><strong>Documentary, 51′</strong> Aerial arts during the war in Ukraine</figcaption>
+        </figure>
       </div>
     </section>
 
   </main>
 
   <footer class="footer" id="contact">
-    <p class="label"><span class="num">06</span> Contact</p>
-    <a class="footer__mail" href="mailto:mail@kbrzezinska.com">Say <em>hello</em></a>
+    <div class="footer__main">
+      <div>
+        <p class="footer__label">Get in touch</p>
+        <a class="footer__mail" href="mailto:mail@kbrzezinska.com">mail@<wbr>kbrzezinska.com</a>
+        <p class="footer__note">Talks, workshops and data projects.</p>
+      </div>
+      <a class="footer__cyrk" href="https://cyrkarium.com">
+        <img src="assets/images/cyrkarium-logo.png" width="299" height="352" alt="" loading="lazy">
+        <span><strong>Fundacja Cyrkarium</strong>Aerial arts in Poland →</span>
+      </a>
+    </div>
     <div class="footer__row">
-      <span>mail@kbrzezinska.com</span>
       <span>© Klaudia Brzezińska</span>
+      <span><a href="https://www.instagram.com/squat_and_rope/">Instagram</a> · <a href="https://www.linkedin.com/in/klaudia-brzezinska/">LinkedIn</a></span>
     </div>
   </footer>
 
   <script>
-    // YouTube ładuje się dopiero po kliknięciu (bez cookies wcześniej).
+    // Filmy z YouTube ładują się dopiero po kliknięciu (bez cookies wcześniej).
     document.querySelectorAll('.video[data-yt]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var f = document.createElement('iframe');
@@ -221,6 +194,21 @@
         box.className = btn.className;
         box.appendChild(f);
         btn.replaceWith(box);
+      });
+    });
+
+    // Filtry osi czasu.
+    var buttons = document.querySelectorAll('.filters button');
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.filter;
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        document.querySelectorAll('.ev').forEach(function (ev) {
+          ev.hidden = f !== 'all' && ev.dataset.cat !== f;
+        });
+        document.querySelectorAll('.tl__year').forEach(function (y) {
+          y.hidden = !y.querySelector('.ev:not([hidden])');
+        });
       });
     });
   </script>
