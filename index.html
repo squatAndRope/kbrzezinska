@@ -13,9 +13,9 @@
   <meta property="og:image" content="https://kbrzezinska.com/assets/images/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#f3ede3">
-  <link rel="icon" href="assets/images/portrait.jpg">
+  <link rel="icon" href="assets/images/headshot.jpg">
   <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -51,8 +51,10 @@
           <a class="btn" href="https://youtu.be/qaxiRb_Bo-o">YouTube</a>
         </div>
       </div>
-      <figure class="hero__photo">
-        <img src="assets/images/portrait.jpg" width="420" height="420" alt="Klaudia on an aerial rope under a steel bridge">
+      <figure class="hero__photo" tabindex="0" aria-label="Portrait of Klaudia. Hover or tap to see her on the aerial rope.">
+        <img class="hero__img hero__img--front" src="assets/images/headshot.jpg" width="900" height="1200" alt="Portrait of Klaudia Brzezińska">
+        <img class="hero__img hero__img--back" src="assets/images/rope-field.jpg" width="960" height="1200" alt="Klaudia on a yellow aerial rope in a summer field" loading="lazy">
+        <figcaption class="hero__hint" aria-hidden="true"><span class="hint-desk">hover</span><span class="hint-touch">tap</span> for the rope ↻</figcaption>
       </figure>
     </section>
 
@@ -195,6 +197,13 @@
         box.appendChild(f);
         btn.replaceWith(box);
       });
+    });
+
+    // Zdjęcie główne: na telefonie zamiana po dotknięciu.
+    var photo = document.querySelector('.hero__photo');
+    photo.addEventListener('click', function () { photo.classList.toggle('is-flipped'); });
+    photo.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); photo.classList.toggle('is-flipped'); }
     });
 
     // Filtry osi czasu.

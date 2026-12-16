@@ -211,3 +211,21 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--rope); outline-
   .ev h4 { font-size: 1.4rem; }
 }
 .tl__y--small { font-style: italic; color: var(--ink-soft); }
+
+/* ---------- Zdjęcie główne: portret, po najechaniu lina ---------- */
+.hero__photo { position: relative; aspect-ratio: 3 / 4; border-radius: 999px 999px 6px 6px; overflow: hidden; cursor: pointer; background: var(--paper-2); }
+.hero__photo .hero__img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; border-radius: 0; transition: opacity .6s ease, transform .9s ease; }
+.hero__img--front { object-position: 50% 30%; }
+.hero__img--back { object-position: 48% 55%; opacity: 0; transform: scale(1.06); }
+.hero__photo:hover .hero__img--back, .hero__photo:focus-visible .hero__img--back, .hero__photo.is-flipped .hero__img--back { opacity: 1; transform: scale(1); }
+.hero__photo:hover .hero__img--front, .hero__photo:focus-visible .hero__img--front, .hero__photo.is-flipped .hero__img--front { opacity: 0; }
+.hero__hint {
+  position: absolute; left: 50%; bottom: 1rem; transform: translateX(-50%);
+  padding: 0.35rem 0.85rem; border-radius: 999px; white-space: nowrap;
+  background: color-mix(in srgb, var(--paper) 85%, transparent); backdrop-filter: blur(4px);
+  font: 500 0.7rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase;
+  transition: opacity .3s;
+}
+.hero__photo:hover .hero__hint, .hero__photo.is-flipped .hero__hint { opacity: 0; }
+.hint-touch { display: none; }
+@media (hover: none) { .hint-desk { display: none; } .hint-touch { display: inline; } }
