@@ -7,7 +7,7 @@ Osobista strona Klaudii Brzezińskiej. Czysty HTML i CSS, bez frameworka i bez C
 | `index.html` | układ i wszystkie teksty (po angielsku) |
 | `styles.css` | wygląd; kolory są na górze pliku |
 | `assets/images/` | zdjęcia, miniatury filmów, logo Cyrkarium |
-| `assets/fonts/` | fonty Instrument Serif i Inter (na stronie, bez Google Fonts) |
+| `assets/fonts/` | fonty Fraunces i DM Sans (na stronie, bez Google Fonts) |
 | `CNAME` | domena dla GitHub Pages |
 
 **Filmy** z YouTube ładują się dopiero po kliknięciu (youtube-nocookie), więc strona nie ustawia ciasteczek.
